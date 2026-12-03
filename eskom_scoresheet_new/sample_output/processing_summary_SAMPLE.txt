@@ -1,0 +1,34 @@
+======================================================================
+ESKOM EXPO SCORESHEET PROCESSING SUMMARY
+======================================================================
+Generated: 2026-07-23T10:00:00
+
+Images processed: 18
+Images failed (moved to Errors): 0
+Total processing time: 142.7 s
+Average processing time per image: 7.9 s
+
+--- Validation ---
+Valid: 17
+Manual review required: 1
+Invalid / failed: 0
+OCR failures: 1
+Missing key values across all records: 0
+
+--- Scoring ---
+OCR accuracy (avg confidence): 90.69
+Average final score: 70.94
+
+--- Medals ---
+Gold: 6
+No Medal: 4
+Bronze: 2
+Highly Commended: 2
+Silver: 4
+
+Duplicate projects resolved: 1
+
+--- Records flagged for manual review ---
+  [B2] PLA007: low OCR confidence
+
+======================================================================

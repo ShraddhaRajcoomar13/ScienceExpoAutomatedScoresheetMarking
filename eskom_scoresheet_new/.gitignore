@@ -1,0 +1,77 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Secrets, service account keys & environment files
+.env
+.env.*
+!.env.example
+*service*account*.json
+*credentials*.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+
+# Generated workbooks, reports & JSON backups
+JudgingResults.xlsx
+ResMasterDraft.xlsx
+Master.xlsx
+*.xlsx
+!requirements*.txt
+validated_records.json
+failed_records.json
+*summary*report*.txt
+*report*.json
+
+# Judging run subfolders, logs & debug scripts
+processed/
+errors/
+logs/
+*.log
+debug_*.py
+tmp_debug_*.py
+
+# Score sheet images & local staging folders
+*.heic
+*.HEIC
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.bmp
+input/
+output/
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# IDEs & OS artifacts
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+```[cite: 2]
+
+### Key exclusions tailored to this repository
+* **Generated spreadsheets & reports:** Ignores output workbooks (`JudgingResults.xlsx`, `ResMasterDraft.xlsx`, `Master.xlsx`), JSON record backups (`validated_records.json`, `failed_records.json`), and summary reports created by `excel_writer.py`, `reports.py`, `sharecheck.py`, and `utd.py`[cite: 2].
+* **Pipeline run folders & logs:** Excludes `processed/`, `errors/`, `logs/`, `*.log`, and temporary debug scripts (`debug_awards.py`, `eskom_scoresheet_new/tmp_debug_awards.py`)[cite: 2].
+* **Score sheet images & data directories:** Avoids committing raw score sheet scans (including `.heic`/`.HEIC` and standard image formats) and local/synced input/output directories[cite: 2].
+* **Secrets & service accounts:** Protects `.env` files and Google service account credential JSONs referenced in `config.py` and `judged.py`[cite: 2].
